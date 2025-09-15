@@ -1,3 +1,4 @@
+import 'package:finance_management/persentation/onboarding/onboarding.dart';
 import 'package:finance_management/persentation/splash/splash.dart';
 import 'package:flutter/material.dart';
 
@@ -15,6 +16,7 @@ class MyApp extends StatelessWidget {
       title: 'Finance Management App',
       routes: {
         '/': (context) => const Splash(),
+        '/onboarding': (context) => const OnboardingPage(),
         // Define other routes here
       },
     );

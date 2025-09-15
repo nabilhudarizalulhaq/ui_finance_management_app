@@ -14,13 +14,13 @@ Color oceanBlueButton = const Color(0xff0068FF);
 // Color uibackgroundColor = const Color(0xffF2F2F2);
 // Color htmlbackgroundColor = const Color(0xffE6EDF4);
 
-TextStyle blackTextStyle = GoogleFonts.inter(color: darkmodeGreenBlack);
-TextStyle whiteTextStyle = GoogleFonts.inter(
+TextStyle blackTextStyle = GoogleFonts.poppins(color: darkmodeGreenBlack);
+TextStyle whiteTextStyle = GoogleFonts.poppins(
   color: backgroundGreenWhiteandLetters,
 );
-TextStyle greyTextStyle = GoogleFonts.inter(color: lettersandIcons);
-TextStyle greenTextStyle = GoogleFonts.inter(color: mainGreen);
-TextStyle blueTextStyle = GoogleFonts.inter(color: oceanBlueButton);
+TextStyle greyTextStyle = GoogleFonts.poppins(color: lettersandIcons);
+TextStyle greenTextStyle = GoogleFonts.poppins(color: mainGreen);
+TextStyle blueTextStyle = GoogleFonts.poppins(color: oceanBlueButton);
 // TextStyle redTextStyle = GoogleFonts.inter(color: errorColor);
 
 FontWeight light = FontWeight.w300;
