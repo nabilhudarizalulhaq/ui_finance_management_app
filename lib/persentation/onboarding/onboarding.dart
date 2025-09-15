@@ -55,6 +55,7 @@ class _OnboardingPageState extends State<OnboardingPage> {
               ),
             ),
             SizedBox(height: 12),
+            //Sign Up
             Container(
               padding: EdgeInsets.symmetric(vertical: 7, horizontal: 11),
               width: 207,
